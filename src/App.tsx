@@ -7,6 +7,7 @@ function App() {
     <div style={{ padding: '40px', fontFamily: 'sans-serif', textAlign: 'center' }}>
       <h1>Hello World - Sistema de Locação 🚀</h1>
       <p>Nosso front-end React + TypeScript já está integrado ao CI/CD!</p>
+      <p>THE QUICK BROWN FOX JUMPED OVER A LAZY DOG</p>
       
       <div style={{ marginTop: '20px' }}>
         <button 
